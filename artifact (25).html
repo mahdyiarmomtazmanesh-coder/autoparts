@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>پخش قطعات خودرو علیرضا قیومی</title>
+<style>
+  :root{
+    --red:#c62828;
+    --red-dark:#8e0000;
+    --black:#0d0d0d;
+    --white:#ffffff;
+  }
+
+  * { box-sizing: border-box; }
+
+  body{
+    margin:0;
+    font-family: Tahoma, Vazir, sans-serif;
+    color:var(--white);
+    background-color: var(--black);
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(198,40,40,0.25) 0, transparent 40%),
+      radial-gradient(circle at 80% 70%, rgba(198,40,40,0.25) 0, transparent 40%),
+      repeating-radial-gradient(circle, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 2px, transparent 3px, transparent 20px);
+    background-attachment: fixed;
+    position: relative;
+    overflow-x:hidden;
+  }
+
+  body::before{
+    content: "🚗 🛞 🚗 🛞 🚗 🛞 🚗 🛞";
+    position: fixed;
+    top:0; left:0;
+    width:200%;
+    height:200%;
+    font-size:60px;
+    line-height:120px;
+    opacity:0.05;
+    white-space: pre-wrap;
+    z-index:-1;
+    transform: rotate(-10deg);
+    letter-spacing: 40px;
+  }
+
+  header{
+    background: linear-gradient(135deg, var(--black), var(--red-dark));
+    text-align:center;
+    padding:40px 20px;
+    border-bottom:5px solid var(--red);
+  }
+  header img{
+    max-width:150px;
+    border-radius:12px;
+    margin-bottom:15px;
+    box-shadow:0 0 15px rgba(198,40,40,0.6);
+  }
+  header h1{
+    font-size:2.2em;
+    margin:5px 0;
+    color:var(--red);
+  }
+  header h2{
+    font-size:1.5em;
+    margin:5px 0;
+    color:var(--white);
+  }
+  header p{
+    max-width:600px;
+    margin:15px auto;
+    font-size:1.1em;
+    color:#eee;
+  }
+  .badge{
+    display:inline-block;
+    margin-top:10px;
+    padding:8px 20px;
+    background:var(--red);
+    border-radius:20px;
+    font-weight:bold;
+    color:var(--white);
+  }
+
+  section{
+    padding:40px 20px;
+    max-width:1000px;
+    margin:0 auto;
+    position:relative;
+    z-index:1;
+  }
+
+  .section-title{
+    text-align:center;
+    font-size:1.8em;
+    margin-bottom:30px;
+    color:var(--red);
+    border-bottom:2px solid var(--red);
+    display:inline-block;
+    padding-bottom:5px;
+  }
+  .section-title-wrap{ text-align:center; }
+
+  .features{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+  }
+  .feature-card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid var(--red);
+    border-radius:12px;
+    padding:25px;
+    width:250px;
+    text-align:center;
+    transition:.3s;
+  }
+  .feature-card:hover{
+    background:rgba(198,40,40,0.15);
+    transform:translateY(-5px);
+  }
+  .feature-card .icon{
+    font-size:2.5em;
+    margin-bottom:10px;
+  }
+
+  .parts-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(180px,1fr));
+    gap:15px;
+  }
+  .part-item{
+    background:rgba(255,255,255,0.05);
+    border:1px solid var(--red);
+    border-radius:10px;
+    padding:20px;
+    text-align:center;
+    font-weight:bold;
+  }
+  .part-item:hover{
+    background:rgba(198,40,40,0.2);
+  }
+
+  .cta{
+    background:linear-gradient(135deg, var(--red-dark), var(--red));
+    text-align:center;
+    padding:50px 20px;
+    margin-top:40px;
+  }
+  .cta h2{
+    font-size:2em;
+    margin-bottom:10px;
+    color:var(--white);
+  }
+  .cta p{
+    font-size:1.1em;
+    margin-bottom:20px;
+  }
+  .cta a{
+    display:inline-block;
+    background:var(--black);
+    color:var(--white);
+    padding:15px 40px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:1.1em;
+    border:2px solid var(--white);
+    transition:.3s;
+  }
+  .cta a:hover{
+    background:var(--white);
+    color:var(--black);
+  }
+
+  footer{
+    background:var(--black);
+    border-top:5px solid var(--red);
+    text-align:center;
+    padding:30px 20px;
+    color:#ccc;
+  }
+  footer div{
+    margin:8px 0;
+    font-size:1.05em;
+  }
+  footer a{
+    color:var(--red);
+    text-decoration:none;
+    font-weight:bold;
+  }
+  footer .legal{
+    margin-top:15px;
+    font-size:0.85em;
+    color:#888;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="1787004365790.png" alt="لوگو پخش قطعات خودرو علیرضا قیومی">
+  <h1>پخش قطعات خودرو</h1>
+  <h2>علیرضا قیومی</h2>
+  <p>تأمین و توزیع انواع قطعات خودرو با کیفیت و اصالت تضمین‌شده</p>
+  <span class="badge">🚚 سراسر تهران</span>
+</header>
+
+<section>
+  <div class="section-title-wrap"><h2 class="section-title">ویژگی‌های ما</h2></div>
+  <div class="features">
+    <div class="feature-card">
+      <div class="icon">✔️</div>
+      <h3>تضمین سلامت کالا</h3>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🚚</div>
+      <h3>رسیدن کالا در سریع‌ترین زمان ممکن</h3>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🗺️</div>
+      <h3>ارسال به سراسر تهران</h3>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title-wrap"><h2 class="section-title">نمونه قطعات موجود</h2></div>
+  <div class="parts-grid">
+    <div class="part-item">رینگ و لاستیک</div>
+    <div class="part-item">کمک فنر</div>
+    <div class="part-item">پولی و تسمه</div>
+    <div class="part-item">فیلتر روغن</div>
+    <div class="part-item">سیم و کابل خودرو</div>
+    <div class="part-item">روغن و اسپری فنی</div>
+    <div class="part-item">لوازم جانبی موتور</div>
+    <div class="part-item">بوش و یاتاقان</div>
+  </div>
+</section>
+
+<div class="cta">
+  <h2>منتظرتونیم</h2>
+  <p>برای استعلام قیمت و ثبت سفارش با ما در تماس باشید</p>
+  <a href="tel:09366757073">تماس با ما</a>
+</div>
+
+<footer>
+  <div>ارتباط با ما</div>
+  <div>📞 شماره تماس: ۰۹۳۶۶۷۵۷۰۷۳</div>
+  <div>💬 پاسخگویی از طریق تماس، پیامک، واتساپ و تلگرام</div>
+  <div class="legal">© پخش قطعات خودرو علیرضا قیومی - تمامی حقوق محفوظ است</div>
+</footer>
+
+</body>
+</html>
